@@ -1,4 +1,4 @@
-# BlueprintVariableMetadata
+BlueprintVariableMetadata
 
 Marketplace link: 
 
@@ -19,7 +19,7 @@ All fancy features from C++ to set how your property details behave are now avai
 - Slider and Clamp for Numeric properties in containers
 
 
-### Using GetOptions
+## Using GetOptions
 Also for GetKeyOptions and GetValueOptions
 
 Binding to function:
