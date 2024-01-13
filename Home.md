@@ -62,3 +62,10 @@ Enter parent tag names separated by commas to filter tag picker options to those
 Allows Maps to display key headers like with simple types.
 Might be problematic with some type customizations, use with caution
 
+
+## Title property
+- Works with C++ structs only
+- Use formatting: "SomeText: {PropName}" or "PropName"
+
+
+
