@@ -24,6 +24,11 @@ All fancy features from C++ to set how your property details behave are now avai
 Can be used to ensure parent class properties are always on top
 
 
+## Edit Condition
+Fill metadata value with condition expression
+- Supports Bool, Numeric, Enum properties
+- Supports bool functions
+  - Must have a single return parameter named 'ReturnValue'
 
 
 
@@ -49,6 +54,9 @@ Bind variable to Widget or Animation created in child class
 1. Create a variable of the desired widget class
 1. Set BindWidget or BindWidgetOptional
 1. Child UserWidget classes will automatically fill this variable with a widget from WidgetTree
+
+## Tag categories
+Enter parent tag names separated by commas to filter tag picker options to those tags
 
 ## Force inline keys
 Allows Maps to display key headers like with simple types.
