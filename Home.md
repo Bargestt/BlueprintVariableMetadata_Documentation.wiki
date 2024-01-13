@@ -1,4 +1,4 @@
-BlueprintVariableMetadata
+**BlueprintVariableMetadata**
 
 Marketplace link: 
 
@@ -8,7 +8,7 @@ Exposes variable metadata editing.
 All fancy features from C++ to set how your property details behave are now available in blueprints
 
 
-### Common use cases
+## Common use cases
 
 - Reorder properties
 - Create a dropdown selector for String/Name properties (Works with maps too)
@@ -17,6 +17,12 @@ All fancy features from C++ to set how your property details behave are now avai
 - Set filtering for Asset/ClassPath properties
 - Tag filtering for GameplayTag properties
 - Slider and Clamp for Numeric properties in containers
+
+
+
+## Property order
+Can be used to ensure parent class properties are always on top
+
 
 
 ## Using GetOptions
@@ -28,3 +34,9 @@ Binding to function:
 
 Binding to a function library
 - Only native libraries are supported
+
+## Asset/Class filtering
+
+Enter a class name into the metadata value
+- Native class name must be in format /Script/ModuleName.ClassName
+- Blueprint classes are allowed, but editor doesn't like them
