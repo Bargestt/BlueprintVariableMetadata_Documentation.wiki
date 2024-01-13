@@ -8,7 +8,6 @@ Exposes variable metadata editing.
 All fancy features from C++ to set how your property details behave are now available in blueprints
 
 
-
 ### Common use cases
 
 - Reorder properties
@@ -18,3 +17,14 @@ All fancy features from C++ to set how your property details behave are now avai
 - Set filtering for Asset/ClassPath properties
 - Tag filtering for GameplayTag properties
 - Slider and Clamp for Numeric properties in containers
+
+
+### Using GetOptions
+Also for GetKeyOptions and GetValueOptions
+
+Binding to function:
+- Function must have a single output parameter named 'ReturnValue'
+- Output parameter must be an array of String or Name
+
+Binding to a function library
+- Only native libraries are supported
