@@ -25,6 +25,8 @@ Can be used to ensure parent class properties are always on top
 
 
 
+
+
 ## Using GetOptions
 Also for GetKeyOptions and GetValueOptions
 
@@ -39,4 +41,16 @@ Binding to a function library
 
 Enter a class name into the metadata value
 - Native class name must be in format /Script/ModuleName.ClassName
-- Blueprint classes are allowed, but editor doesn't like them
+- Blueprint classes are allowed, but the editor doesn't like them
+
+## Widget binding
+Bind variable to Widget or Animation created in child class
+
+1. Create a variable of the desired widget class
+1. Set BindWidget or BindWidgetOptional
+1. Child UserWidget classes will automatically fill this variable with a widget from WidgetTree
+
+## Force inline keys
+Allows Maps to display key headers like with simple types.
+Might be problematic with some type customizations, use with caution
+
