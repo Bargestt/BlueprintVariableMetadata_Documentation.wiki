@@ -1,5 +1,3 @@
-1. Create new blueprint
-![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/995fc47b-cd39-492d-ab19-2ae7c2c67f93)
 1. Create variable NameSelector
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/0e14bae8-df77-472e-b6ae-b028d9857330)
 1. Create Function GetNames, ensure it has a return value named 'ReturnValue'
