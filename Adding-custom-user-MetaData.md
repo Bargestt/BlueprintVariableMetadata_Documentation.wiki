@@ -20,7 +20,10 @@
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/082babf8-9ef0-4756-bec5-858dd844d436)
 
 1. Fill filter values
-  - To find variable type you can hover over Metadata property in Variable Details panel
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/5b3c80df-6f6e-43cb-9e4e-beb914b48f7b)
+
+To find variable type you can hover over Metadata property in Variable Details panel
+![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/94f22fd6-93aa-4163-8e5f-d09a76e12dcb)
+
 
 
