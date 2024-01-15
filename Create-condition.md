@@ -1,6 +1,3 @@
-
-### Create condition
-
 1. Create bool variable MyCondition
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/1003a41e-8411-4030-b036-9cc34926c5ce)
 1. Select variable NameSelector and Add EditCondition metadata
