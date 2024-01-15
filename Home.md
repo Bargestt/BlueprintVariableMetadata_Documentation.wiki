@@ -7,7 +7,7 @@ Exposes variable metadata editing.
 
 All fancy features from C++ to set how your property details behave are now available in blueprints
 
-### Common use cases
+## Common use cases
 
 - Reorder properties
 - Create a dropdown selector for String/Name properties (Works with maps too)
