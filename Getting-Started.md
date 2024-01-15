@@ -1,6 +1,0 @@
-### Create value picker
-
-
-
-
-
