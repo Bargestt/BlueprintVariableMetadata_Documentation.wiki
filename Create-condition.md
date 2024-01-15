@@ -1,0 +1,15 @@
+
+### Create condition
+
+1. Create bool variable MyCondition
+![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/1003a41e-8411-4030-b036-9cc34926c5ce)
+1. Select variable NameSelector and Add EditCondition metadata
+![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/3d0da7d9-f401-40df-b7fe-4f7cfaceba93)
+1. Write MyCondition in metadata value
+![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/1a55e9ba-c175-47f7-805c-86486c07e882)
+1. Now when you uncheck MyCondition, NameSelector will not be editable
+![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/62590a7b-ab03-4470-b0fc-60ddddf0dcd3)
+1. Select MyCondtion variable and then add InlineEditConditionToggle metadata
+![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/5b909e11-6766-49a0-9957-90aebe2008b7)
+Now checkbox is inlined with NameSelector
+![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/1261b223-8ce8-477b-8471-2e96ba8c2d52)
