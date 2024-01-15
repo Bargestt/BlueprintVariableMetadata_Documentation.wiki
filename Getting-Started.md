@@ -1,5 +1,4 @@
-
-In this example, we will create a Name variable with selectable options and a variable that disable it when unchecked
+### Create value picker
 
 1. Create new blueprint
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/995fc47b-cd39-492d-ab19-2ae7c2c67f93)
@@ -15,6 +14,7 @@ In this example, we will create a Name variable with selectable options and a va
 You now have working value picker
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/08218071-57e8-438a-9c14-08aca0004b09)
 
+### Create condition
 
 1. Create bool variable MyCondition
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/1003a41e-8411-4030-b036-9cc34926c5ce)
