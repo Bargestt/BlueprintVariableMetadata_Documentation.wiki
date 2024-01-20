@@ -1,3 +1,7 @@
+Ensure the plugin is enabled by checking **Edit -> Plugins**
+![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/eaf44351-e566-4715-8575-8544f3ff3d86)
+
+
 When the plugin is enabled, any user-created blueprint variable will have an additional property
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/c0e96f79-c23c-4ac1-a755-2606e59a5757)
 
