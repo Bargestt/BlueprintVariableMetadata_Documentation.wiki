@@ -1,6 +1,6 @@
 **BlueprintVariableMetadata**
 
-Marketplace link: [https://www.unrealengine.com/marketplace/en-US/product/44a8341054be460cb4528d2a5a4ac9ae](https://www.unrealengine.com/marketplace/en-US/product/44a8341054be460cb4528d2a5a4ac9ae)
+Marketplace link: [https://www.unrealengine.com/marketplace/en-US/product/blueprint-variable-metadata](https://www.unrealengine.com/marketplace/en-US/product/blueprint-variable-metadata)
 
 
 Exposes variable metadata editing.
