@@ -6,7 +6,7 @@ You can filter data assets by DataRegistry tags
 - Meta Key: **RequiredAssetDataTags** 
 - Meta Value:
   - For Native struct: **RowStructure=/Script/ModuleName.StructureName**
-  - For Blueprint struct: **RowStructure=/Game/StructureName.StructureName**
+  - For Blueprint struct: **RowStructure=/Game/PathTo/StructureName.StructureName**
 
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/055c9c3f-2138-4c6c-9761-4bf852886ff0)
 ![image](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/assets/13734283/16d3126e-39de-4034-a436-0b2b38e3fc45)
