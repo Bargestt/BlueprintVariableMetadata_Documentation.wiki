@@ -16,3 +16,4 @@ All fancy features from C++ to set how your property details behave are now avai
   - [Create Condition](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/wiki/Create-condition)
   - [Create Function condition](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/wiki/Create-function-condition)
   - [Condition Expression](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/wiki/Condition-expression)  
+  - [Using with DataTables](https://github.com/Bargestt/BlueprintVariableMetadata_Documentation/wiki/Using-with-DataTables)  
