@@ -4,6 +4,7 @@ Structures must be
 
 You can filter data assets by DataRegistry tags
 - Meta Key: **RequiredAssetDataTags** 
+- Meta Value:
   - For Native struct: **RowStructure=/Script/ModuleName.StructureName**
   - For Blueprint struct: **RowStructure=/Game/StructureName.StructureName**
 
@@ -15,6 +16,7 @@ You can filter data assets by DataRegistry tags
 When using the structure **DataTableRowHandle** you can use this method to filter tables
 
 - Meta Key: **RowType** 
+- Meta Value:
   - For Native struct: **/Script/ModuleName.StructureName**
   - For Blueprint struct: **StructureName** or **StructureName.StructureName**
 
